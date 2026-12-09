@@ -11,7 +11,7 @@
 </head>
 <body>
 <h1>Moongarden: Privacy Policy</h1>
-<p>Last updated: 7 December 2026</p>
+<p>Last updated: 9 December 2026</p>
 
 <p>Moongarden is a cycle and pregnancy tracker made by Marko Barackov, an independent developer. This page explains what the app stores, where, who can see it, and how to delete it.</p>
 
@@ -19,7 +19,10 @@
 <ul>
   <li><strong>Your account:</strong> the identifier and, if you allow it, the email address from Sign in with Apple or Sign in with Google, and the display name you choose.</li>
   <li><strong>What you log:</strong> period dates, flow, symptoms, mood and the private note of each day, and your answers to the first question in the app.</li>
+  <li><strong>Pregnancy:</strong> when you turn pregnancy mode on, the due date, the day it started, how many babies, the kind of tree in your garden, and when it ends, whether the baby was born (with the birth date and the names you give) or the pregnancy ended.</li>
   <li><strong>Sharing:</strong> who you share with, which groups of data you share with each person, and open invitations.</li>
+  <li><strong>What I need today:</strong> the needs you send (such as a hug or a walk), the short message you may add, when you sent it and to whom.</li>
+  <li><strong>Notifications:</strong> when push notifications are on, a token that lets the server deliver a notification to your phone. It identifies the app on your device, nothing else.</li>
 </ul>
 <p>Predictions (next period, fertile days, ovulation) are calculated on your phone and are not stored. Reminder settings and reminders stay on your phone; reminders are local notifications, never sent from a server.</p>
 
@@ -28,7 +31,8 @@
 
 <h2>Who can see it</h2>
 <ul>
-  <li>Only people you invite, and only the groups you switch on for each of them: period and prediction; fertile days and ovulation; mood; symptoms with flow. Your private daily note is never shared.</li>
+  <li>Only people you invite, and only the groups you switch on for each of them: period and prediction; fertile days and ovulation; mood; symptoms with flow; pregnancy. Your private daily note is never shared.</li>
+  <li>A "What I need today" message goes only to the people you pick when you send it. The notification on their lock screen says only that you sent a message in Moongarden.</li>
   <li>Either side can end a share at any time; after that the other person sees nothing more.</li>
   <li>The app does not sell your data, show advertising, or use analytics or tracking. Nothing is shared with advertisers or data brokers.</li>
 </ul>
@@ -37,8 +41,9 @@
 <ul>
   <li>Supabase: storage of your account and logs.</li>
   <li>Apple and Google: only for signing in, when you choose that method.</li>
+  <li>Google Firebase Cloud Messaging: delivers push notifications, when they are on. It receives the notification and your phone's token, not your logs.</li>
   <li>Google Fonts: the app may download its typefaces from Google's font servers, which see your device's IP address.</li>
-  <li>Apple TestFlight, during testing: Apple may share crash reports and feedback you choose to send.</li>
+  <li>Apple TestFlight and Google Play testing, during testing: Apple and Google may share crash reports and feedback you choose to send.</li>
 </ul>
 
 <h2>Deleting your data</h2>
